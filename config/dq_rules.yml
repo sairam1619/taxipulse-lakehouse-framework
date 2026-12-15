@@ -1,0 +1,14 @@
+- name: fare_must_be_positive
+  criticality: error
+  check:
+    function: is_not_less_than
+    arguments:
+      col_name: fare_amount
+      limit: 1.0
+
+- name: pickup_zip_not_null
+  criticality: error
+  check:
+    function: is_not_null
+    arguments:
+      col_name: pickup_zip
